@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Build Microsoft Teams customization using the SharePoint Framework
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-teams-dev](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-teams-dev) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-teams-dev)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to leveraging your SharePoint Framework customizations with Microsoft Teams.
-
-> This module is also published as a Microsoft Learn module: [Build Microsoft Teams customization using the SharePoint Framework](https://learn.microsoft.com/training/modules/sharepoint-spfx-teams-dev)
-
-## Lab - Build Microsoft Teams customization using the SharePoint Framework
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-- [Exercise - Deploy SharePoint Framework solutions to Microsoft Teams](https://learn.microsoft.com/training/modules/sharepoint-spfx-teams-dev/3-exercise-deploy)
-
-  In this exercise, you'll create a SharePoint Framework web part solution that will work in both SharePoint Online and as a tab in Microsoft Teams.
-
-- [Exercise - Add conditional logic for SharePoint or Microsoft Teams](https://learn.microsoft.com/training/modules/sharepoint-spfx-teams-dev/5-exercise-conditional-logic)
-
-  In this exercise, you'll update the SharePoint Framework web part from the previous exercise to display different information depending on whether its running within a SharePoint or Microsoft Teams context.
-
-- [Exercise - Update configuration settings](https://learn.microsoft.com/training/modules/sharepoint-spfx-teams-dev/7-exercise-update-configuration-settings)
-
-  In this exercise, you'll update the configuration settings for the SharePoint Framework application and the configuration details of the Microsoft Teams application.
-
-## Demos
-
-- [Deploy SharePoint Framework solutions to Microsoft Teams](./Demos/01-spfxteams)
-- [Add conditional logic for SharePoint or Microsoft Teams](./Demos/02-spfxteams)
-- [Update Configuration Settings](./Demos/03-spfxteams)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Build Microsoft Teams customization using the SharePoint Framework](https://www.youtube.com/watch?v=Yfs3-qawJfA&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                                           |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                      Comments                      |
 | ------- | ------------------ | -------------------------------------------------- |
+| 1.20    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.19    | May 25, 2025       | FY2026Q4 content refresh; update to SPFx v1.23.0   |
 | 1.18    | December 13, 2024  | FY2025Q2 content refresh; update to SPFx v1.20.0   |
 | 1.17    | June 14, 2024      | FY2024Q4 content refresh; update to SPFx v1.19.0   |
